@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2e8">
+  <meta name="description" content="Тёплое письмо для Ульяны." />
+  <title>Для Ульяны, с любовью</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <section class="entry-screen" id="entry-screen" aria-label="Открытка открывается">
+    <div class="entry-card">
+      <div class="heart-stage" aria-hidden="true">
+        <svg class="heart-illustration" viewBox="0 0 220 210" role="img">
+          <defs>
+            <linearGradient id="heart-fill" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#edaaa9" />
+              <stop offset="1" stop-color="#c96f7c" />
+            </linearGradient>
+          </defs>
+          <g class="heart-half heart-half-left">
+            <path class="heart-shape" d="M110 194C92 177 26 132 22 82 18 35 73 13 110 58L92 89 119 105 92 133 119 150Z" />
+            <path class="heart-highlight" d="M54 55c10-9 24-12 35-8" />
+          </g>
+          <g class="heart-half heart-half-right">
+            <path class="heart-shape" d="M110 194 119 150 92 133 119 105 92 89 110 58c37-45 92-23 88 24-4 50-70 95-88 112Z" />
+          </g>
+          <path class="heart-crack" d="m110 58-18 31 27 16-27 28 27 17-9 44" />
+          <g class="wrap-bandage wrap-one" transform="rotate(-17 110 105)" aria-hidden="true">
+            <rect x="46" y="91" width="128" height="27" rx="6" />
+            <path d="M58 97v15m13-15v15m13-15v15m13-15v15m13-15v15m13-15v15m13-15v15m13-15v15" />
+          </g>
+          <g class="wrap-bandage wrap-two" transform="rotate(16 110 137)" aria-hidden="true">
+            <rect x="55" y="125" width="110" height="24" rx="6" />
+            <path d="M67 130v14m13-14v14m13-14v14m13-14v14m13-14v14m13-14v14m13-14v14" />
+          </g>
+        </svg>
+        <span class="heart-glint glint-one">✦</span>
+        <span class="heart-glint glint-two">✧</span>
+      </div>
+      <p class="entry-kicker">НЕМНОГО ЗАБОТЫ — И СНОВА ЦЕЛОЕ</p>
+      <h2>Собираю сердечко</h2>
+      <p class="entry-status" id="entry-status">Подбираю самые тёплые слова…</p>
+      <button class="skip-entry" id="skip-entry" type="button">Открыть сразу <span aria-hidden="true">♡</span></button>
+    </div>
+  </section>
+
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="page-wrap" id="page-wrap" inert>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="В начало страницы"><span class="brand-heart">♥</span> маленькое письмо</a>
+      <img class="pusheen-sticker pusheen-heart" src="assets/pusheen-heart.png" alt="" aria-hidden="true">
+      <span class="top-note">собрано с теплом <span aria-hidden="true">♡</span></span>
+    </header>
+
+    <main id="top">
+      <section class="postcard" aria-labelledby="page-title">
+        <div class="postcard-flower flower-one" aria-hidden="true">✿</div>
+        <div class="postcard-flower flower-two" aria-hidden="true">✿</div>
+        <div class="letter-side">
+          <div class="tiny-label"><span class="tiny-heart">♡</span> ТЕБЕ, УЛЬЯНА</div>
+          <h1 id="page-title" tabindex="-1">Прости меня,<br><em>Ульяна</em></h1>
+          <p class="intro">Я подготовил для тебя это письмо и наши тёплые моменты. Читай, когда захочется.</p>
+
+          <div class="envelope-scene" id="envelope-scene">
+            <button type="button" class="envelope-button" id="envelope-button" aria-expanded="false" aria-controls="letter-paper" aria-label="Открыть конверт с письмом">
+              <span class="envelope-back" aria-hidden="true"></span>
+              <span class="envelope-letter" aria-hidden="true"><span>письмо для Ульяны</span><b>♡</b></span>
+              <span class="envelope-flap" aria-hidden="true"></span>
+              <span class="envelope-pocket" aria-hidden="true"></span>
+              <span class="envelope-seal" aria-hidden="true">♥</span>
+            </button>
+            <img class="pusheen-sticker pusheen-christmas" src="assets/pusheen-christmas.png" alt="" aria-hidden="true">
+            <p class="envelope-instruction" id="envelope-instruction">Нажми на конверт, чтобы открыть письмо</p>
+          </div>
+
+          <article class="letter-paper" id="letter-paper" aria-label="Личное письмо" hidden>
+            <div class="letter-topline"><span>МОИ СЛОВА ДЛЯ ТЕБЯ</span><span class="tiny-stamp">♡</span></div>
+            <div class="letter-copy" id="letter-copy">
+              <!-- Замени абзац ниже своим текстом. Переносы и 20+ строк поддерживаются. -->
+              <p class="letter-placeholder">Уль, я не хочу с тобой ругатся, я правда стараюсь для тебя, мне не все ранво, я правда не знаю что случилось и что я тебе сказал, но я не хочу с тобой ругаться, я правда пытался понять но все так же не смог, я стараюсь следить за своими словами или поведением что бы ты могла чувствовать себя маленькой девочкой которую я смогу защитить от всего, но и стараюсь быть с тобой более искренним, веду себя иногда не думая не о чем, хочется рядом с самым близким человеком просто побыть собой, я не могу оставлять это снова так, мне не хорошо от того что я сделал тебе больно или обидел тебя, я хочу встречать рассветы и провожать закаты вместе а не ругаться по мелочам, я очень люблю тебя и хочу пробыть с тобой всю жизнь, ты та ради кого я отказался от всех, прости меня пожалуйста и помоги понять как исправится или сделать твою жизнь со мной лучше, я люблю тебя, Уля. Даже если это глупо в твоих глазах, если я постоянно не понимаю или не слушаю, знай пожалуйста, что мне не безразлично, просто мы разные люди и все видим по своему, ты ведь сама всегда говорила, что отношения выстраиваются путем обсуждение и компромиссов, и я очень хочу сделать первый шаг,  загладить свою вину и хоть немного но может порадовать или хотя бы заставить улыбнуться девочку которой любуюсь каждый день, о которой думаю перед сном представляя будующее и которая занимает первое место в моей жизни.</p>
+            </div>
+            <div class="letter-signoff"><span class="signoff-heart">♥</span><span>с нежностью</span></div>
+          </article>
+
+        </div>
+
+        <aside class="memory-side" aria-label="Наши фотографии">
+          <figure class="photo-card photo-main">
+            <span class="photo-tape" aria-hidden="true"></span>
+            <div class="photo-flip">
+              <div class="photo-flip-inner">
+                <button type="button" class="photo-open" aria-label="Перевернуть нашу фотографию в зоопарке" aria-pressed="false">
+                  <span class="front-shade" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="photo-back" aria-label="Скрыть нашу фотографию в зоопарке" aria-hidden="true" tabindex="-1">
+                  <img src="assets/together-at-the-zoo.webp" alt="" fetchpriority="high">
+                </button>
+              </div>
+            </div>
+            <figcaption><span>ОДИН ИЗ МОИХ ЛЮБИМЫХ ДНЕЙ</span><span>♡</span></figcaption>
+          </figure>
+          <div class="small-photos">
+            <figure class="photo-card photo-cat">
+              <div class="photo-flip">
+                <div class="photo-flip-inner">
+                  <button type="button" class="photo-open" aria-label="Перевернуть фотографию с котиком" aria-pressed="false">
+                    <span class="front-shade" aria-hidden="true"></span>
+                  </button>
+                  <button type="button" class="photo-back" aria-label="Скрыть фотографию с котиком" aria-hidden="true" tabindex="-1">
+                    <img src="assets/ulyana-and-cat.webp" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
+              <figcaption><span>ТЫ И ТИША</span><span>♥</span></figcaption>
+            </figure>
+            <figure class="photo-card photo-turtle">
+              <div class="photo-flip">
+                <div class="photo-flip-inner">
+                  <button type="button" class="photo-open" aria-label="Перевернуть фотографию с черепахами" aria-pressed="false">
+                    <span class="front-shade" aria-hidden="true"></span>
+                  </button>
+                  <button type="button" class="photo-back" aria-label="Скрыть фотографию с черепахами" aria-hidden="true" tabindex="-1">
+                    <img src="assets/turtle-visit.webp" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
+              <figcaption><span>ЛЮБОПЫТНАЯ ЛЮБИМКА</span><span>♡</span></figcaption>
+            </figure>
+            <figure class="photo-card photo-blanket">
+              <div class="photo-flip">
+                <div class="photo-flip-inner">
+                  <button type="button" class="photo-open" aria-label="Перевернуть фотографию под пледом" aria-pressed="false">
+                    <span class="front-shade" aria-hidden="true"></span>
+                  </button>
+                  <button type="button" class="photo-back" aria-label="Скрыть фотографию под пледом" aria-hidden="true" tabindex="-1">
+                    <img src="assets/blanket-fort.webp" alt="Ульяна отдыхает под мягким пледом" loading="lazy">
+                  </button>
+                </div>
+              </div>
+              <figcaption><span>ДЕЛЬФИНЧИК РУГАЕТСЯ</span><span>♡</span></figcaption>
+            </figure>
+            <figure class="photo-card photo-zoo-selfie">
+              <div class="photo-flip">
+                <div class="photo-flip-inner">
+                  <button type="button" class="photo-open" aria-label="Перевернуть наше селфи в зоопарке" aria-pressed="false">
+                    <span class="front-shade" aria-hidden="true"></span>
+                  </button>
+                  <button type="button" class="photo-back" aria-label="Скрыть наше селфи в зоопарке" aria-hidden="true" tabindex="-1">
+                    <img src="assets/zoo-selfie.webp" alt="Совместное селфи у вольера в зоопарке" loading="lazy">
+                  </button>
+                </div>
+              </div>
+              <figcaption><span>А ТУТ Я НЕ ПОЛУЧИЛСЯ(</span><span>♡</span></figcaption>
+            </figure>
+            <figure class="photo-card photo-cozy">
+              <div class="photo-flip">
+                <div class="photo-flip-inner">
+                  <button type="button" class="photo-open" aria-label="Перевернуть наше домашнее селфи" aria-pressed="false">
+                    <span class="front-shade" aria-hidden="true"></span>
+                  </button>
+                  <button type="button" class="photo-back" aria-label="Скрыть наше домашнее селфи" aria-hidden="true" tabindex="-1">
+                    <img src="assets/cozy-selfie.webp" alt="Совместное селфи дома" loading="lazy">
+                  </button>
+                </div>
+              </div>
+              <figcaption><span>ЛЫСИКИ</span><span>♡</span></figcaption>
+            </figure>
+            <img class="pusheen-sticker pusheen-coffee" src="assets/pusheen-coffee.png" alt="" aria-hidden="true" loading="lazy">
+          </div>
+          <p class="memory-note"><span aria-hidden="true">✿</span> Нажми на серую карточку, и снимок проявится в цвете ♡</p>
+          <div class="heart-doodle" aria-hidden="true">♡</div>
+        </aside>
+
+        <section class="reply-section" aria-labelledby="reply-title">
+          <span class="reply-flower reply-flower-left" aria-hidden="true">✿</span>
+          <span class="reply-flower reply-flower-right" aria-hidden="true">♡</span>
+          <p class="reply-kicker">САМОЕ ВАЖНОЕ</p>
+          <h2 id="reply-title">Ты прощаешь меня?</h2>
+          <p class="reply-help">Любой твой ответ важен. Вторая кнопка немного озорничает, но всё равно тебя дождётся ♡</p>
+          <div class="reply-buttons" id="reply-buttons">
+            <button type="button" class="answer-button reply-yes" id="forgive-button">
+              <span class="answer-decoration" aria-hidden="true">♡</span>
+              <span class="answer-copy"><span class="answer-title">Прощаю</span><span class="answer-caption">Давай обнимемся и начнём с хорошего</span></span>
+              <span class="answer-sparkle" aria-hidden="true">✧</span>
+            </button>
+            <button type="button" class="answer-button reply-pout" id="pout-button">
+              <span class="answer-decoration pout-face" aria-hidden="true">🥺</span>
+              <span class="answer-copy"><span class="answer-title">Я ещё дуюсь</span><span class="answer-caption">Мне нужно немного времени</span></span>
+              <span class="answer-sparkle" aria-hidden="true">♡</span>
+            </button>
+          </div>
+          <p class="reply-result" id="reply-result" role="status" aria-live="polite"></p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer"><span>СДЕЛАНО ДЛЯ ТЕБЯ, УЛЬЯНА</span><span>♥</span><span>НЕ ТОРОПИСЬ С ОТВЕТОМ</span></footer>
+  </div>
+
+  <div class="party-layer" id="party-layer" aria-hidden="true"></div>
+
+</body>
+</html>
